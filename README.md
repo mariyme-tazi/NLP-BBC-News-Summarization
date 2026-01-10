@@ -1,5 +1,5 @@
-readme = """# 📰 Système de Résumé Automatique BBC News
-
+# 📝 Automatic Text Summarization (NLP)
+This project implements an automatic text summarization system using Natural Language Processing techniques.
 ![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
@@ -29,5 +29,13 @@ Trois approches sont comparées:
 | T5 | 0.498 | 0.267 | 0.421 |
 
 🏆 Meilleur modèle: **BART**
+## 📓 Notebook
+The main implementation is available in the Jupyter Notebook.
 
-## 📁 Structure
+## 🛠 Technologies
+- Python
+- NLP
+- Jupyter Notebook
+
+## 👩‍💻 Author
+Mariyme Tazi
