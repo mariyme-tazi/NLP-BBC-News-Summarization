@@ -1,41 +1,57 @@
 # 📝 Automatic Text Summarization (NLP)
-This project implements an automatic text summarization system using Natural Language Processing techniques.
-![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
+# 📝 Automatic Text Summarization using NLP
 
-> Projet NLP - Résumé automatique utilisant BART et T5 sur le dataset BBC News
+This repository presents an **automatic text summarization system** based on **Natural Language Processing (NLP)** techniques.  
+The goal of this project is to automatically generate concise and relevant summaries from long textual documents, particularly journalistic articles.
 
-## 🎯 Description
+This work was carried out as an **academic project** focusing on text preprocessing, linguistic analysis, and summarization modeling.
 
-Ce projet implémente un système complet de résumé automatique de texte en anglais.
-Trois approches sont comparées:
+---
 
-- **TextRank** (Extractif)
-- **BART** (Abstractif)  
-- **T5** (Abstractif)
+## 🎯 Project Objectives
 
-## 📊 Dataset
+The main objectives of this project are:
 
-- **Source**: BBC News Summary
-- **Taille**: 2,225 articles
-- **Catégories**: Business, Entertainment, Politics, Sport, Tech
+- Preprocess raw textual data efficiently
+- Extract meaningful linguistic features
+- Apply NLP techniques for automatic summarization
+- Evaluate the quality of generated summaries
+- Build a clean and reusable project structure
 
-## 🚀 Résultats
+---
 
-| Modèle | ROUGE-1 | ROUGE-2 | ROUGE-L |
-|--------|---------|---------|---------|
-| TextRank | 0.412 | 0.168 | 0.298 |
-| BART | 0.524 | 0.289 | 0.441 |
-| T5 | 0.498 | 0.267 | 0.421 |
+## 🧠 Project Overview
 
-🏆 Meilleur modèle: **BART**
-## 📓 Notebook
-The main implementation is available in the Jupyter Notebook.
+Automatic text summarization is a key task in NLP, especially with the growing amount of textual data available online.  
+This project explores **extractive summarization approaches**, where the most important sentences are selected from the original text to form a summary.
 
-## 🛠 Technologies
-- Python
-- NLP
-- Jupyter Notebook
+The system processes raw text, applies several preprocessing steps, and generates summaries based on statistical and linguistic representations.
+
+---
+
+## 📂 Project Structure
+NLP-Text-Summarization/
+│
+├── notebooks/ # Main Jupyter Notebook containing the full pipeline
+│ # (data loading, preprocessing, modeling, evaluation)
+│
+├── dataset/ # Dataset used in the project
+│ └── README.md # Description of the dataset and its structure
+│
+├── src/ # Source code for preprocessing and utilities
+│
+├── models/ # Saved or trained models
+│
+├── results/ # Generated summaries and evaluation results
+│
+├── docs/ # Project documentation and report
+│
+├── app/ # Application or user interface (Gradio / future work)
+│
+├── .github/workflows # GitHub Actions (CI configuration)
+│
+└── README.md # Project overview and documentation
+
 
 ## 👩‍💻 Author
 Mariyme Tazi
