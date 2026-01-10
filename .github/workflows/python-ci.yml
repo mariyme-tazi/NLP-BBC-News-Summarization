@@ -1,0 +1,68 @@
+
+---
+
+## 📊 Dataset
+
+The dataset consists of **textual documents (articles)** and their corresponding **reference summaries**.
+
+### Dataset Characteristics
+- Type: Text data
+- Format: CSV / Text files
+- Content:
+  - Original articles
+  - Human-written summaries
+
+The dataset is used for:
+- Training summarization models
+- Evaluating summarization quality
+
+📌 **Note**:  
+The dataset is intended for **educational and research purposes only**.
+
+---
+
+## ⚙️ Data Preprocessing
+
+Several preprocessing steps are applied to improve text quality and model performance:
+
+- Text cleaning
+- Lowercasing
+- Tokenization
+- Stop-word removal
+- Lemmatization
+- Handling punctuation and special characters
+
+These steps help reduce noise and enhance semantic representation.
+
+---
+
+## 🧩 Methodology
+
+The summarization pipeline follows these steps:
+
+1. **Data Loading**
+2. **Text Preprocessing**
+3. **Feature Extraction**
+4. **Sentence Scoring**
+5. **Summary Generation**
+6. **Result Evaluation**
+
+The approach focuses mainly on **extractive summarization**, selecting the most informative sentences from the original document.
+
+---
+
+## 🧪 Experiments & Results
+
+The experiments demonstrate that the system is capable of generating coherent and informative summaries.
+
+Results are stored in the `results/` folder and include:
+- Generated summaries
+- Comparative evaluations with reference summaries
+
+---
+
+## 🚀 How to Run the Project
+
+1. Clone the repository:
+```bash
+git clone https://github.com/your-username/NLP-Text-Summarization.git
