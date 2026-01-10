@@ -1,4 +1,3 @@
-# 📝 Automatic Text Summarization (NLP)
 # 📝 Automatic Text Summarization using NLP
 
 This repository presents an **automatic text summarization system** based on **Natural Language Processing (NLP)** techniques.  
